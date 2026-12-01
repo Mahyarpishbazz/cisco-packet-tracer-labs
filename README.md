@@ -28,9 +28,9 @@ cybersecurity, in a practical, lab-first way.
 ## How to open
 
 1. Install [Cisco Packet Tracer](https://www.netacad.com/courses/packet-tracer) (free with a Cisco NetAcad account).
-2. Download any `.pkt` file from the `labs/` folder.
+2. Download any `.pkt` file.
 3. Open it in Packet Tracer and explore the topology and device configs.
 
 ## Author
 
-**Mahyar Pishbaz** — Cybersecurity / SOC
+**Mahyar Pishbaz**

@@ -1,4 +1,5 @@
 # Cisco Packet Tracer Labs
+![Cisco Packet Tracer topology](photoExample.png)
 
 Hands-on Cisco networking labs built in **Cisco Packet Tracer** while taking the
 *"Cisco Configuration, No Fluff: A Quick Practical Course"* (Maktabkhooneh, 14 hours).

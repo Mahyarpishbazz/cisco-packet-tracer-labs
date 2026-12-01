@@ -6,7 +6,7 @@ Hands-on Cisco networking labs built in **Cisco Packet Tracer** while taking the
 The goal: cover the essential CCNA-level topics that matter to someone working in
 cybersecurity, in a practical, lab-first way.
 
-🔗 Certificate: https://maktabkhooneh.org/certificates/MK-H3S1GL
+🔗 Certificate: https://maktabkhooneh.org/certificates/MK-H3S1GL/?lang=en
 
 ## Labs
 
